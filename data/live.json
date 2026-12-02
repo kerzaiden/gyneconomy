@@ -71,13 +71,13 @@
  },
  "vixClose": {
   "kind": "scalar",
-  "value": 23.81,
-  "asOf": "2026-11-27"
+  "value": 19.26,
+  "asOf": "2026-12-01"
  },
  "vix3mClose": {
   "kind": "scalar",
-  "value": 23.82,
-  "asOf": "2026-11-27"
+  "value": 20.78,
+  "asOf": "2026-12-01"
  },
  "capeValue": {
   "kind": "scalar",
@@ -85,15 +85,16 @@
   "asOf": "2026-11-01"
  },
  "_meta": {
-  "fetchedAt": "2026-12-01T11:09:32Z",
+  "fetchedAt": "2026-12-02T17:47:44Z",
   "ok": [
-   "yieldCurve",
    "fedFunds",
    "vixClose",
    "vix3mClose",
    "capeValue"
   ],
-  "failed": [],
+  "failed": [
+   "yieldCurve: treasury: HTTP 404"
+  ],
   "note": "Fetched from primary sources. A reading that failed keeps its previous document and its own asOf. The daily task copies every document into the artifact's database."
  }
 }
