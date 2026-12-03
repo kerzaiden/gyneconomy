@@ -71,13 +71,13 @@
  },
  "vixClose": {
   "kind": "scalar",
-  "value": 19.26,
-  "asOf": "2026-12-01"
+  "value": 18.38,
+  "asOf": "2026-12-02"
  },
  "vix3mClose": {
   "kind": "scalar",
-  "value": 20.78,
-  "asOf": "2026-12-01"
+  "value": 20.25,
+  "asOf": "2026-12-02"
  },
  "capeValue": {
   "kind": "scalar",
@@ -85,7 +85,7 @@
   "asOf": "2026-11-01"
  },
  "_meta": {
-  "fetchedAt": "2026-12-02T17:47:44Z",
+  "fetchedAt": "2026-12-03T21:45:46Z",
   "ok": [
    "fedFunds",
    "vixClose",
