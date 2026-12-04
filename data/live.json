@@ -5,58 +5,58 @@
   "rows": [
    {
     "m": "1M",
-    "y": 4.28
+    "y": 4.29
    },
    {
     "m": "2M",
-    "y": 4.31
+    "y": 4.35
    },
    {
     "m": "3M",
-    "y": 4.32
+    "y": 4.34
    },
    {
     "m": "4M",
-    "y": 4.4
+    "y": 4.45
    },
    {
     "m": "6M",
-    "y": 4.5
+    "y": 4.52
    },
    {
     "m": "1Y",
-    "y": 4.64
+    "y": 4.71
    },
    {
     "m": "2Y",
-    "y": 4.74
+    "y": 4.86
    },
    {
     "m": "3Y",
-    "y": 4.74
+    "y": 4.89
    },
    {
     "m": "5Y",
-    "y": 4.76
+    "y": 4.92
    },
    {
     "m": "7Y",
-    "y": 4.83
+    "y": 4.99
    },
    {
     "m": "10Y",
-    "y": 4.93
+    "y": 5.08
    },
    {
     "m": "20Y",
-    "y": 5.35
+    "y": 5.47
    },
    {
     "m": "30Y",
-    "y": 5.31
+    "y": 5.42
    }
   ],
-  "asOf": "2026-11-30"
+  "asOf": "2026-12-03"
  },
  "fedFunds": {
   "kind": "object",
@@ -85,16 +85,15 @@
   "asOf": "2026-11-01"
  },
  "_meta": {
-  "fetchedAt": "2026-12-03T21:45:46Z",
+  "fetchedAt": "2026-12-04T11:13:36Z",
   "ok": [
+   "yieldCurve",
    "fedFunds",
    "vixClose",
    "vix3mClose",
    "capeValue"
   ],
-  "failed": [
-   "yieldCurve: treasury: HTTP 404"
-  ],
+  "failed": [],
   "note": "Fetched from primary sources. A reading that failed keeps its previous document and its own asOf. The daily task copies every document into the artifact's database."
  }
 }
