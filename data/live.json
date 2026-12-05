@@ -71,21 +71,21 @@
  },
  "vixClose": {
   "kind": "scalar",
-  "value": 18.38,
-  "asOf": "2026-12-02"
+  "value": 18.46,
+  "asOf": "2026-12-03"
  },
  "vix3mClose": {
   "kind": "scalar",
-  "value": 20.25,
-  "asOf": "2026-12-02"
+  "value": 20.31,
+  "asOf": "2026-12-03"
  },
  "capeValue": {
   "kind": "scalar",
-  "value": 39.37,
-  "asOf": "2026-11-01"
+  "value": 38.33,
+  "asOf": "2026-12-01"
  },
  "_meta": {
-  "fetchedAt": "2026-12-04T11:13:36Z",
+  "fetchedAt": "2026-12-05T03:47:26Z",
   "ok": [
    "yieldCurve",
    "fedFunds",
