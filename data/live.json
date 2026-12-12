@@ -13,7 +13,7 @@
    },
    {
     "m": "3M",
-    "y": 4.36
+    "y": 4.37
    },
    {
     "m": "4M",
@@ -21,63 +21,63 @@
    },
    {
     "m": "6M",
-    "y": 4.54
+    "y": 4.55
    },
    {
     "m": "1Y",
-    "y": 4.7
+    "y": 4.69
    },
    {
     "m": "2Y",
-    "y": 4.78
+    "y": 4.74
    },
    {
     "m": "3Y",
-    "y": 4.75
+    "y": 4.72
    },
    {
     "m": "5Y",
-    "y": 4.78
+    "y": 4.73
    },
    {
     "m": "7Y",
-    "y": 4.84
+    "y": 4.8
    },
    {
     "m": "10Y",
-    "y": 4.93
+    "y": 4.88
    },
    {
     "m": "20Y",
-    "y": 5.35
+    "y": 5.3
    },
    {
     "m": "30Y",
-    "y": 5.3
+    "y": 5.26
    }
   ],
-  "asOf": "2026-12-10"
+  "asOf": "2026-12-11"
  },
  "fedFunds": {
   "kind": "object",
-  "lo": 3.75,
-  "hi": 4,
+  "lo": 4,
+  "hi": 4.25,
   "lastMove": "+0.25",
   "lastMoveLabel": "raised a quarter point",
-  "asOf": "Sep 16, 2026",
+  "asOf": "Dec 9, 2026",
   "next": "Jan 27, 2027",
-  "turnLabel": "First hike since",
-  "turnValue": "2023"
+  "turnLabel": "Hikes in a row",
+  "turnValue": "2 since Sep 2026"
  },
  "vixClose": {
   "kind": "scalar",
-  "value": 20.73,
-  "asOf": "2026-12-09"
+  "value": 26.23,
+  "asOf": "2026-12-10"
  },
  "vix3mClose": {
   "kind": "scalar",
-  "value": 22.08,
-  "asOf": "2026-12-09"
+  "value": 25.83,
+  "asOf": "2026-12-10"
  },
  "capeValue": {
   "kind": "scalar",
@@ -85,7 +85,7 @@
   "asOf": "2026-12-01"
  },
  "_meta": {
-  "fetchedAt": "2026-12-11T11:45:42Z",
+  "fetchedAt": "2026-12-12T11:57:28Z",
   "ok": [
    "yieldCurve",
    "fedFunds",
